@@ -1,0 +1,119 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "R1",
+        "name": "Via Regia",
+        "hub_ids": ["H1", "H2", "H3"],
+        "description": "The ancient King's Road crossing Saxony from west to east, under royal protection since the 13th century. Used by merchants, pilgrims, armies and Saxon postal coaches.",
+        "url": "https://postwege.de/routes/via-regia"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [12.37, 51.34],
+          [12.58, 51.35],
+          [12.73, 51.37],
+          [13.05, 51.28],
+          [13.30, 51.20],
+          [13.47, 51.16],
+          [13.74, 51.05]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "R2",
+        "name": "Silberstraße",
+        "hub_ids": ["H2", "H4", "H5"],
+        "description": "The Silver Road connecting the mining towns of the Erzgebirge. Stagecoaches carried silver ore, coins and Saxon mint officials south from Meißen through Freiberg to Zwickau.",
+        "url": "https://postwege.de/routes/silberstrasse"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [12.68, 51.32],
+          [12.75, 51.15],
+          [12.88, 51.02],
+          [12.92, 50.85],
+          [12.80, 50.79],
+          [12.65, 50.78],
+          [12.50, 50.72]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "R3",
+        "name": "Fürstenweg",
+        "hub_ids": ["H1", "H4", "H3"],
+        "description": "The Princes' Way, used by Saxon nobility travelling between Leipzig, the Erzgebirge mining towns and the royal residence at Dresden.",
+        "url": "https://postwege.de/routes/furstenweg"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [12.37, 51.34],
+          [12.45, 51.18],
+          [12.55, 51.05],
+          [12.75, 50.95],
+          [12.92, 50.85],
+          [13.10, 50.88],
+          [13.30, 50.93],
+          [13.52, 50.99],
+          [13.74, 51.05]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "R4",
+        "name": "Böhmische Poststraße",
+        "hub_ids": ["H3", "H4", "H5"],
+        "description": "The royal post road from Dresden through Freiberg and Zwickau into the Kingdom of Bohemia, carrying dispatches and travellers bound for Prague through the Erzgebirge passes.",
+        "url": "https://postwege.de/routes/bohmische-poststrasse"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [13.74, 51.05],
+          [13.55, 50.98],
+          [13.34, 50.91],
+          [12.92, 50.85],
+          [12.72, 50.79],
+          [12.50, 50.72],
+          [12.38, 50.55],
+          [12.30, 50.40]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route_id": "R5",
+        "name": "Pilgerweg Meißen",
+        "hub_ids": ["H1", "H2", "H3"],
+        "description": "A pilgrimage route connecting Leipzig, Meißen Cathedral and Dresden, following the banks of the Elbe. Travellers sought blessings at the cathedral before continuing east.",
+        "url": "https://postwege.de/routes/pilgerweg-meissen"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [12.37, 51.34],
+          [12.47, 51.40],
+          [12.60, 51.42],
+          [12.68, 51.32],
+          [12.90, 51.25],
+          [13.20, 51.16],
+          [13.47, 51.10],
+          [13.74, 51.05]
+        ]
+      }
+    }
+  ]
+}

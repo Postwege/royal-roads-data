@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Augustusburg Castle",
+        "description": "Hunting lodge of the Electors of Saxony.",
+        "url": "https://postwege.de/pois/augustusburg"
+      },
+      "geometry": { "type": "Point", "coordinates": [13.1, 50.82] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Albrechtsburg Meißen",
+        "description": "First Gothic castle palace in Germany.",
+        "url": "https://postwege.de/pois/albrechtsburg"
+      },
+      "geometry": { "type": "Point", "coordinates": [12.67, 51.34] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moritzburg Palace",
+        "description": "Baroque hunting palace surrounded by lakes.",
+        "url": "https://postwege.de/pois/moritzburg"
+      },
+      "geometry": { "type": "Point", "coordinates": [13.67, 51.16] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Schönfeld Tavern Site",
+        "description": "Historic waystation for travellers on the Via Regia.",
+        "url": "https://postwege.de/pois/schonfeld"
+      },
+      "geometry": { "type": "Point", "coordinates": [13.1, 51.28] }
+    }
+  ]
+}

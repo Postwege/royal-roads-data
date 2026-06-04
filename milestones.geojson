@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Postdistanzsäule Wurzen",
+        "description": "Original 18th-century sandstone postal column in Wurzen's market square, marking distances to Dresden and Leipzig in old Saxon miles.",
+        "url": "https://postwege.de/milestones/wurzen"
+      },
+      "geometry": { "type": "Point", "coordinates": [12.727, 51.366] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Postdistanzsäule Oschatz",
+        "description": "Postal column at a historic crossroads where the Via Regia met the northern road to Torgau. Stagecoach records from 1710 note a regular horse-change stop here.",
+        "url": "https://postwege.de/milestones/oschatz"
+      },
+      "geometry": { "type": "Point", "coordinates": [13.108, 51.299] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Postdistanzsäule Nossen",
+        "description": "The Nossen column marked a junction where travellers branched south to Freiberg or north to Meißen. The posting station here operated from 1698 to 1866.",
+        "url": "https://postwege.de/milestones/nossen"
+      },
+      "geometry": { "type": "Point", "coordinates": [13.297, 51.054] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Postdistanzsäule Großenhain",
+        "description": "One of the best-preserved Saxon postal columns, still carrying its original inscribed distances and the royal coat of arms, placed in 1722 under Augustus the Strong.",
+        "url": "https://postwege.de/milestones/grossenhain"
+      },
+      "geometry": { "type": "Point", "coordinates": [13.522, 51.294] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Postdistanzsäule Chemnitz",
+        "description": "The Chemnitz postal column stood at the southern junction of the Silberstraße, directing silver transports towards Freiberg and onward to Dresden.",
+        "url": "https://postwege.de/milestones/chemnitz"
+      },
+      "geometry": { "type": "Point", "coordinates": [12.920, 50.833] }
+    }
+  ]
+}
